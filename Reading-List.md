@@ -7,4 +7,5 @@ inspired
 fearless organization -  Amy C. Edmondson - https://fearlessorganization.com/
 
 # Read
-Management 3.0
+Inspired - Marty Cagan - oct. 21
+Management 3.0 - Jurgen Appello - march 21
