@@ -2,7 +2,7 @@
 
 #want to read
 
-
+https://blog.octo.com/le-pmo-de-lecosysteme-agile/
 
 https://echometerapp.com/de/scrum-master-performance/
 https://medium.com/ceoquest/in-the-loop-chapter-7-organization-design-and-self-organized-teams-2795a51b2f63
