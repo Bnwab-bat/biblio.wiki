@@ -20,6 +20,10 @@ scaling up - Verne Harnish
 
 Das kollegial geführte Unternehmen - Bernd Oestereich, Claudia Schröder
 
+The Art of Leadership: Small Things, Done Well - Michael Lopp
+
+Blue Ocean Strategy: How to Create Uncontested Market Space and Make the Competition Irrelevant - W. Chan Kim, Renée A. Mauborgne
+
 
 # Done
 fearless organization -  Amy C. Edmondson - https://fearlessorganization.com/ - Mar. 22
