@@ -1,7 +1,7 @@
 Welcome!
 # Reading
-
-fearless organization -  Amy C. Edmondson - https://fearlessorganization.com/
+The first 90 Days
+Lost in Management
 Coaching agile Teams - Lyssa Adkins
 Empowered - Cagan Jones
 
@@ -11,8 +11,11 @@ the 12 week year
 Start with Why - Simon Senek
 Radical Candor - Kim Scott
 scaling up - Verne Harnish
+Das kollegial geführte Unternehmen - Bernd Oestereich, Claudia Schröder
+
 
 # Done
+fearless organization -  Amy C. Edmondson - https://fearlessorganization.com/ - Mar. 22
 Corporate Rebels - Jost Minaar & Pim De Moree - Feb. 22
 Inspired - Marty Cagan - nov. 21
 an elegant puzzle oct.21
