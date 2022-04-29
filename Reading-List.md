@@ -24,6 +24,8 @@ The Art of Leadership: Small Things, Done Well - Michael Lopp
 
 Blue Ocean Strategy: How to Create Uncontested Market Space and Make the Competition Irrelevant - W. Chan Kim, Renée A. Mauborgne
 
+Quality land
+
 
 # Done
 fearless organization -  Amy C. Edmondson - https://fearlessorganization.com/ - Mar. 22
