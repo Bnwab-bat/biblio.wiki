@@ -6,7 +6,7 @@ La violence et le sacré
 
 la faillite de la pensée manageriale
 
-#on hold
+# on hold
 
 Coaching agile Teams - Lyssa Adkins
 
