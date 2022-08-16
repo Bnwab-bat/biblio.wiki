@@ -1,12 +1,16 @@
 Welcome!
 # Reading
-The first 90 Days
 
-Lost in Management
+
+La violence et le sacré
+
+la faillite de la pensée manageriale
+
+#on hold
 
 Coaching agile Teams - Lyssa Adkins
 
-Empowered - Cagan Jones
+
 
 
 # Want to read
@@ -28,6 +32,13 @@ Quality land
 
 
 # Done
+
+Empowered - Cagan Jones
+
+Lost in Management
+
+The first 90 Days
+
 fearless organization -  Amy C. Edmondson - https://fearlessorganization.com/ - Mar. 22
 
 Corporate Rebels - Jost Minaar & Pim De Moree - Feb. 22
